@@ -4,11 +4,40 @@ import requests
 from datetime import datetime, timedelta
 
 CATEGORIES = {
-    "🗺️ Quy hoạch & Bản đồ (GIS / Urban Planning)": [
+    "🏗️ CAD, Kiến trúc & Xây dựng (CAD / BIM / Architecture)": [
+        "topic:cad",
+        "topic:bim",
+        "topic:architecture",
+        "topic:ifc",
+        "topic:freecad",
+    ],
+    "🗺️ Quy hoạch Đô thị & Bản đồ (Urban Planning / GIS)": [
+        "topic:urban-planning",
+        "topic:smart-city",
         "topic:gis",
         "topic:geospatial",
-        "topic:urban-planning",
         "topic:openstreetmap",
+    ],
+    "🗄️ Quản lý & Kỹ thuật Dữ liệu (Data Management / Data Engineering)": [
+        "topic:data-management",
+        "topic:data-engineering",
+        "topic:data-warehouse",
+        "topic:etl",
+        "topic:database",
+    ],
+    "📋 Quản lý Dự án & Cộng tác (Project Management / ERP)": [
+        "topic:project-management",
+        "topic:task-management",
+        "topic:kanban",
+        "topic:erp",
+        "topic:workflow",
+    ],
+    "💰 Quản lý Tài chính & Kế toán (Finance / Accounting)": [
+        "topic:personal-finance",
+        "topic:finance",
+        "topic:accounting",
+        "topic:fintech",
+        "topic:budgeting",
     ],
     "📄 Xử lý Văn bản & Tài liệu (NLP / OCR / Docs)": [
         "topic:ocr",
@@ -46,14 +75,24 @@ def fetch_category_repos(queries, limit=7):
             "order": "desc",
             "per_page": 10,
         }
-        res = requests.get("https://api.github.com/search/repositories", params=params, headers=headers, timeout=20)
+        res = requests.get(
+            "https://api.github.com/search/repositories",
+            params=params,
+            headers=headers,
+            timeout=20,
+        )
         print(f"Query [{params['q']}] -> status {res.status_code}")
         if res.status_code == 200:
             for item in res.json().get("items", []):
                 seen[item["full_name"]] = item
-        time.sleep(2)
+        elif res.status_code == 403:
+            print("⚠️ Chạm giới hạn API (Rate Limit), tạm nghỉ 15 giây...")
+            time.sleep(15)
+        time.sleep(3)
 
-    ranked = sorted(seen.values(), key=lambda x: x.get("stargazers_count", 0), reverse=True)
+    ranked = sorted(
+        seen.values(), key=lambda x: x.get("stargazers_count", 0), reverse=True
+    )
     return ranked[:limit]
 
 
@@ -78,7 +117,12 @@ def generate_readme():
             name = f"**[{r['full_name']}]({r['html_url']})**"
             stars = f"⭐ {r['stargazers_count']:,}"
             lang = r.get("language") or "N/A"
-            desc = (r.get("description") or "Không có mô tả").replace("|", "-").replace("\n", " ").strip()
+            desc = (
+                (r.get("description") or "Không có mô tả")
+                .replace("|", "-")
+                .replace("\n", " ")
+                .strip()
+            )
             if len(desc) > 120:
                 desc = desc[:117] + "..."
             lines.append(f"| {name} | {stars} | `{lang}` | {desc} |\n")
