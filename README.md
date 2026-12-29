@@ -1,6 +1,6 @@
 # 📌 Top GitHub Repositories Theo Lĩnh Vực
 
-*Tự động quét và cập nhật lần cuối: **28/12/2026 01:57***
+*Tự động quét và cập nhật lần cuối: **29/12/2026 03:02***
 
 Các kho lưu trữ nổi bật có hoạt động cập nhật trong 90 ngày qua.
 
@@ -10,95 +10,95 @@ Các kho lưu trữ nổi bật có hoạt động cập nhật trong 90 ngày q
 
 | Dự án | Số sao | Ngôn ngữ | Mô tả |
 | :--- | :---: | :---: | :--- |
-| **[charlax/professional-programming](https://github.com/charlax/professional-programming)** | ⭐ 51,740 | `Python` | A collection of learning resources for curious software engineers |
-| **[DovAmir/awesome-design-patterns](https://github.com/DovAmir/awesome-design-patterns)** | ⭐ 50,344 | `N/A` | A curated list of software and architecture related design patterns. |
-| **[karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design)** | ⭐ 47,586 | `N/A` | Learn how to design systems at scale and prepare for system design interviews |
-| **[mingrammer/diagrams](https://github.com/mingrammer/diagrams)** | ⭐ 42,871 | `Python` | :art: Diagram as Code for prototyping cloud system architectures |
-| **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** | ⭐ 40,449 | `Rust` | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, ... |
-| **[FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD)** | ⭐ 37,062 | `C++` | Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler. |
-| **[earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)** | ⭐ 29,447 | `Python` | Design physical products with AI |
+| **[charlax/professional-programming](https://github.com/charlax/professional-programming)** | ⭐ 51,744 | `Python` | A collection of learning resources for curious software engineers |
+| **[DovAmir/awesome-design-patterns](https://github.com/DovAmir/awesome-design-patterns)** | ⭐ 50,364 | `N/A` | A curated list of software and architecture related design patterns. |
+| **[karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design)** | ⭐ 47,597 | `N/A` | Learn how to design systems at scale and prepare for system design interviews |
+| **[mingrammer/diagrams](https://github.com/mingrammer/diagrams)** | ⭐ 42,873 | `Python` | :art: Diagram as Code for prototyping cloud system architectures |
+| **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** | ⭐ 41,286 | `Rust` | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, ... |
+| **[FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD)** | ⭐ 37,109 | `C++` | Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler. |
+| **[earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)** | ⭐ 29,498 | `Python` | Design physical products with AI |
 
 ## 🗺️ Quy hoạch Đô thị & Bản đồ (Urban Planning / GIS)
 
 | Dự án | Số sao | Ngôn ngữ | Mô tả |
 | :--- | :---: | :---: | :--- |
-| **[bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)** | ⭐ 70,343 | `JavaScript` | God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intellig... |
-| **[louis-e/arnis](https://github.com/louis-e/arnis)** | ⭐ 19,225 | `Rust` | Generate any location from the real world in Minecraft with a high level of detail. |
-| **[liketrek/TREK](https://github.com/liketrek/TREK)** | ⭐ 16,627 | `TypeScript` | The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, of... |
-| **[organicmaps/organicmaps](https://github.com/organicmaps/organicmaps)** | ⭐ 16,475 | `C++` | 🍃 Organic Maps is a free Android & iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. ... |
-| **[CesiumGS/cesium](https://github.com/CesiumGS/cesium)** | ⭐ 16,145 | `JavaScript` | An open-source JavaScript library for world-class 3D globes and maps :earth_americas: |
-| **[keplergl/kepler.gl](https://github.com/keplergl/kepler.gl)** | ⭐ 12,176 | `TypeScript` | Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets. |
-| **[BigBodyCobain/Shadowbroker](https://github.com/BigBodyCobain/Shadowbroker)** | ⭐ 12,008 | `Python` | Open-source intelligence for the global theater. Track everything from the corporate/private jets of the wealthy, and... |
+| **[bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)** | ⭐ 70,415 | `JavaScript` | God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intellig... |
+| **[louis-e/arnis](https://github.com/louis-e/arnis)** | ⭐ 19,237 | `Rust` | Generate any location from the real world in Minecraft with a high level of detail. |
+| **[liketrek/TREK](https://github.com/liketrek/TREK)** | ⭐ 16,660 | `TypeScript` | The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, of... |
+| **[organicmaps/organicmaps](https://github.com/organicmaps/organicmaps)** | ⭐ 16,492 | `C++` | 🍃 Organic Maps is a free Android & iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. ... |
+| **[CesiumGS/cesium](https://github.com/CesiumGS/cesium)** | ⭐ 16,149 | `JavaScript` | An open-source JavaScript library for world-class 3D globes and maps :earth_americas: |
+| **[keplergl/kepler.gl](https://github.com/keplergl/kepler.gl)** | ⭐ 12,177 | `TypeScript` | Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets. |
+| **[BigBodyCobain/Shadowbroker](https://github.com/BigBodyCobain/Shadowbroker)** | ⭐ 12,021 | `Python` | Open-source intelligence for the global theater. Track everything from the corporate/private jets of the wealthy, and... |
 
 ## 🗄️ Quản lý & Kỹ thuật Dữ liệu (Data Management / Data Engineering)
 
 | Dự án | Số sao | Ngôn ngữ | Mô tả |
 | :--- | :---: | :---: | :--- |
-| **[supabase/supabase](https://github.com/supabase/supabase)** | ⭐ 116,501 | `TypeScript` | The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI... |
-| **[netdata/netdata](https://github.com/netdata/netdata)** | ⭐ 82,062 | `Go` | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synt... |
-| **[Asabeneh/30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python)** | ⭐ 81,425 | `Python` | The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 da... |
-| **[redis/redis](https://github.com/redis/redis)** | ⭐ 78,162 | `C` | For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most featur... |
-| **[apache/superset](https://github.com/apache/superset)** | ⭐ 76,157 | `Python` | Apache Superset is a Data Visualization and Data Exploration Platform |
-| **[pathwaycom/pathway](https://github.com/pathwaycom/pathway)** | ⭐ 61,816 | `Python` | Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG. |
-| **[meilisearch/meilisearch](https://github.com/meilisearch/meilisearch)** | ⭐ 60,347 | `Rust` | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. |
+| **[supabase/supabase](https://github.com/supabase/supabase)** | ⭐ 116,573 | `TypeScript` | The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI... |
+| **[netdata/netdata](https://github.com/netdata/netdata)** | ⭐ 82,078 | `Go` | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synt... |
+| **[redis/redis](https://github.com/redis/redis)** | ⭐ 78,180 | `C` | For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most featur... |
+| **[apache/superset](https://github.com/apache/superset)** | ⭐ 76,163 | `Python` | Apache Superset is a Data Visualization and Data Exploration Platform |
+| **[pathwaycom/pathway](https://github.com/pathwaycom/pathway)** | ⭐ 61,806 | `Python` | Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG. |
+| **[meilisearch/meilisearch](https://github.com/meilisearch/meilisearch)** | ⭐ 60,359 | `Rust` | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. |
+| **[etcd-io/etcd](https://github.com/etcd-io/etcd)** | ⭐ 52,899 | `Go` | Distributed reliable key-value store for the most critical data of a distributed system |
 
 ## 📋 Quản lý Dự án & Cộng tác (Project Management / ERP)
 
 | Dự án | Số sao | Ngôn ngữ | Mô tả |
 | :--- | :---: | :---: | :--- |
-| **[n8n-io/n8n](https://github.com/n8n-io/n8n)** | ⭐ 215,762 | `TypeScript` | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-ho... |
-| **[langgenius/dify](https://github.com/langgenius/dify)** | ⭐ 163,840 | `Python` | Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on... |
-| **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** | ⭐ 136,586 | `Python` | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dict... |
-| **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)** | ⭐ 124,821 | `TypeScript` | The open-source app everyone uses to manage agents at work |
-| **[lobehub/lobehub](https://github.com/lobehub/lobehub)** | ⭐ 86,971 | `TypeScript` | 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by them... |
-| **[AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** | ⭐ 81,002 | `Dart` | Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more ... |
-| **[makeplane/plane](https://github.com/makeplane/plane)** | ⭐ 64,744 | `TypeScript` | 🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manag... |
+| **[n8n-io/n8n](https://github.com/n8n-io/n8n)** | ⭐ 215,879 | `TypeScript` | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-ho... |
+| **[langgenius/dify](https://github.com/langgenius/dify)** | ⭐ 163,885 | `Python` | Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on... |
+| **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** | ⭐ 137,253 | `Python` | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dict... |
+| **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)** | ⭐ 125,042 | `TypeScript` | The open-source app everyone uses to manage agents at work |
+| **[lobehub/lobehub](https://github.com/lobehub/lobehub)** | ⭐ 86,997 | `TypeScript` | 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by them... |
+| **[AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** | ⭐ 81,047 | `Dart` | Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more ... |
+| **[makeplane/plane](https://github.com/makeplane/plane)** | ⭐ 64,779 | `TypeScript` | 🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manag... |
 
 ## 💰 Quản lý Tài chính & Kế toán (Finance / Accounting)
 
 | Dự án | Số sao | Ngôn ngữ | Mô tả |
 | :--- | :---: | :---: | :--- |
-| **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** | ⭐ 127,587 | `TypeScript` | TradingAgents: Towards Agentic Finance Research |
-| **[openbq-org/OpenBB](https://github.com/openbq-org/OpenBB)** | ⭐ 77,072 | `Python` | Open Data Platform for analysts, quants and AI agents. |
-| **[microsoft/qlib](https://github.com/microsoft/qlib)** | ⭐ 51,611 | `Python` | Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring i... |
-| **[juspay/hyperswitch](https://github.com/juspay/hyperswitch)** | ⭐ 47,098 | `Rust` | Open source, composable payments platform - PCI compliant - SaaS and Self-host options - Enables connectivity to mult... |
-| **[vnpy/vnpy](https://github.com/vnpy/vnpy)** | ⭐ 46,898 | `Python` | 基于Python的开源量化交易平台开发框架 |
-| **[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** | ⭐ 44,320 | `Python` | "Vibe-Trading: Your Personal Trading Agent" |
-| **[frappe/erpnext](https://github.com/frappe/erpnext)** | ⭐ 42,550 | `Python` | Free and Open Source Enterprise Resource Planning (ERP) |
+| **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** | ⭐ 127,700 | `TypeScript` | TradingAgents: Towards Agentic Finance Research |
+| **[openbq-org/OpenBB](https://github.com/openbq-org/OpenBB)** | ⭐ 77,118 | `Python` | Open Data Platform for analysts, quants and AI agents. |
+| **[microsoft/qlib](https://github.com/microsoft/qlib)** | ⭐ 51,656 | `Python` | Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring i... |
+| **[juspay/hyperswitch](https://github.com/juspay/hyperswitch)** | ⭐ 47,101 | `Rust` | Open source, composable payments platform - PCI compliant - SaaS and Self-host options - Enables connectivity to mult... |
+| **[vnpy/vnpy](https://github.com/vnpy/vnpy)** | ⭐ 46,908 | `Python` | 基于Python的开源量化交易平台开发框架 |
+| **[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** | ⭐ 44,641 | `Python` | "Vibe-Trading: Your Personal Trading Agent" |
+| **[frappe/erpnext](https://github.com/frappe/erpnext)** | ⭐ 42,587 | `Python` | Free and Open Source Enterprise Resource Planning (ERP) |
 
 ## 📄 Xử lý Văn bản & Tài liệu (NLP / OCR / Docs)
 
 | Dự án | Số sao | Ngôn ngữ | Mô tả |
 | :--- | :---: | :---: | :--- |
-| **[microsoft/markitdown](https://github.com/microsoft/markitdown)** | ⭐ 204,883 | `Python` | Python tool for converting files and office documents to Markdown. |
-| **[huggingface/transformers](https://github.com/huggingface/transformers)** | ⭐ 170,421 | `Python` | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, a... |
-| **[Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)** | ⭐ 100,040 | `TypeScript` | #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere |
-| **[PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)** | ⭐ 95,060 | `Python` | Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the... |
-| **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** | ⭐ 87,260 | `Python` | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. |
-| **[tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract)** | ⭐ 78,130 | `C++` | Tesseract Open Source OCR Engine (main repository) |
-| **[hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory)** | ⭐ 76,726 | `Python` | Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024) |
+| **[microsoft/markitdown](https://github.com/microsoft/markitdown)** | ⭐ 205,139 | `Python` | Python tool for converting files and office documents to Markdown. |
+| **[huggingface/transformers](https://github.com/huggingface/transformers)** | ⭐ 170,474 | `Python` | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, a... |
+| **[Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)** | ⭐ 100,141 | `TypeScript` | #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere |
+| **[PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)** | ⭐ 95,112 | `Python` | Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the... |
+| **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** | ⭐ 88,449 | `Python` | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. |
+| **[tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract)** | ⭐ 78,147 | `C++` | Tesseract Open Source OCR Engine (main repository) |
+| **[hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory)** | ⭐ 76,739 | `Python` | Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024) |
 
 ## 🎨 Đồ họa & Trực quan hóa (Graphics / 3D / DataViz)
 
 | Dự án | Số sao | Ngôn ngữ | Mô tả |
 | :--- | :---: | :---: | :--- |
-| **[mrdoob/three.js](https://github.com/mrdoob/three.js)** | ⭐ 123,059 | `JavaScript` | JavaScript 3D Library. |
-| **[d3/d3](https://github.com/d3/d3)** | ⭐ 114,283 | `Shell` | Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: |
-| **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** | ⭐ 84,362 | `HTML` | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram typ... |
-| **[netdata/netdata](https://github.com/netdata/netdata)** | ⭐ 82,062 | `Go` | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synt... |
-| **[grafana/grafana](https://github.com/grafana/grafana)** | ⭐ 78,616 | `Go` | The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multi... |
-| **[apache/superset](https://github.com/apache/superset)** | ⭐ 76,157 | `Python` | Apache Superset is a Data Visualization and Data Exploration Platform |
-| **[bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)** | ⭐ 70,343 | `JavaScript` | God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intellig... |
+| **[mrdoob/three.js](https://github.com/mrdoob/three.js)** | ⭐ 123,246 | `JavaScript` | JavaScript 3D Library. |
+| **[d3/d3](https://github.com/d3/d3)** | ⭐ 114,285 | `Shell` | Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada: |
+| **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** | ⭐ 84,556 | `HTML` | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram typ... |
+| **[netdata/netdata](https://github.com/netdata/netdata)** | ⭐ 82,078 | `Go` | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synt... |
+| **[grafana/grafana](https://github.com/grafana/grafana)** | ⭐ 78,635 | `Go` | The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multi... |
+| **[apache/superset](https://github.com/apache/superset)** | ⭐ 76,163 | `Python` | Apache Superset is a Data Visualization and Data Exploration Platform |
+| **[bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)** | ⭐ 70,416 | `JavaScript` | God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intellig... |
 
 ## 📈 Dự báo & Mô phỏng (Forecasting / Simulation)
 
 | Dự án | Số sao | Ngôn ngữ | Mô tả |
 | :--- | :---: | :---: | :--- |
-| **[redis/redis](https://github.com/redis/redis)** | ⭐ 78,162 | `C` | For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most featur... |
-| **[prometheus/prometheus](https://github.com/prometheus/prometheus)** | ⭐ 68,483 | `Go` | The Prometheus monitoring system and time series database. |
-| **[influxdata/influxdb](https://github.com/influxdata/influxdb)** | ⭐ 31,922 | `Rust` | Scalable datastore for metrics, events, and real-time analytics |
-| **[taosdata/TDengine](https://github.com/taosdata/TDengine)** | ⭐ 25,243 | `C` | High-performance, scalable time-series database designed for Industrial IoT (IIoT) scenarios |
-| **[timescale/timescaledb](https://github.com/timescale/timescaledb)** | ⭐ 24,015 | `C` | A time-series database for high-performance real-time analytics packaged as a Postgres extension |
-| **[meta/prophet](https://github.com/meta/prophet)** | ⭐ 20,574 | `Python` | Tool for producing high quality forecasts for time series data that has multiple seasonality with linear or non-linea... |
-| **[influxdata/telegraf](https://github.com/influxdata/telegraf)** | ⭐ 17,973 | `Go` | Agent for collecting, processing, aggregating, and writing metrics, logs, and other arbitrary data. |
+| **[redis/redis](https://github.com/redis/redis)** | ⭐ 78,180 | `C` | For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most featur... |
+| **[prometheus/prometheus](https://github.com/prometheus/prometheus)** | ⭐ 68,512 | `Go` | The Prometheus monitoring system and time series database. |
+| **[influxdata/influxdb](https://github.com/influxdata/influxdb)** | ⭐ 31,923 | `Rust` | Scalable datastore for metrics, events, and real-time analytics |
+| **[taosdata/TDengine](https://github.com/taosdata/TDengine)** | ⭐ 25,246 | `C` | High-performance, scalable time-series database designed for Industrial IoT (IIoT) scenarios |
+| **[timescale/timescaledb](https://github.com/timescale/timescaledb)** | ⭐ 24,020 | `C` | A time-series database for high-performance real-time analytics packaged as a Postgres extension |
+| **[meta/prophet](https://github.com/meta/prophet)** | ⭐ 20,577 | `Python` | Tool for producing high quality forecasts for time series data that has multiple seasonality with linear or non-linea... |
+| **[influxdata/telegraf](https://github.com/influxdata/telegraf)** | ⭐ 17,976 | `Go` | Agent for collecting, processing, aggregating, and writing metrics, logs, and other arbitrary data. |
 
